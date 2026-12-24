@@ -72,7 +72,11 @@ jobs:
         with:
           validate-wrappers: false
           gradle-version: "9.6.1"
-
+      - name: Ember theme
+        run: |
+          pip install pillow
+          python3 ember.py
+          
       - name: Run scripts
         run: |
           ./scripts/languagelist_updater.sh
