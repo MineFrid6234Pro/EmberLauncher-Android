@@ -131,7 +131,7 @@ print('Ember theme applied')
 # Ссылки, заголовок и выбор фона
 edit(res + 'values/strings.xml', [(r'(name="discord_invite"[^>]*>)[^<]*<', r'\1https://discord.gg/vvp2gCQN6<')])
 
-def button(ident, text, icon, after):
+def button(ident, icon, text, after):
     return ('<com.kdt.mcgui.LauncherMenuButton android:id="@+id/%s" style="@style/LauncherMenuButton.Universal" '
             'android:layout_width="match_parent" android:drawableStart="@drawable/%s" android:text="%s" '
             '%s />\n') % (ident, icon, text, after)
